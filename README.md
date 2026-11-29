@@ -1,4 +1,7 @@
-## Hi there 👋
+## Yo 👋
+
+### My discord server: https://discord.gg/2gyV4Afvpk
+you can ask me questions and track my projects there.
 
 <!--
 **Convergencedeu/Convergencedeu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
