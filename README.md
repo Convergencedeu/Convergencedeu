@@ -1,6 +1,6 @@
 ## Yo 👋
 
-### My discord server: https://discord.gg/2gyV4Afvpk
+### My discord server: [![Discord](https://shields.io)](https://discord.gg/2gyV4Afvpk)
 you can ask me questions and track my projects there.
 
 <!--
